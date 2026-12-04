@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Readora Digital - Your online bookstore for ebooks, learning and personal growth.">
+<title>Readora Digital | Your Digital Library</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f7f3;
+  color: #18243a;
+}
+header {
+  background: #14233d;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 25px; font-weight: bold; color: #e5bd65; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: #eae5d9;
+}
+.hero h1 { font-size: 42px; margin: 0 0 15px; }
+.hero p { color: #555; font-size: 17px; }
+.hero a {
+  display: inline-block;
+  margin-top: 18px;
+  background: #bd9141;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+section { padding: 45px 7%; }
+.section-title { text-align: center; margin-bottom: 30px; }
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 18px;
+}
+.category {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 9px;
+  box-shadow: 0 2px 9px #00000010;
+}
+.category h3 { color: #bd9141; }
+footer {
+  background: #14233d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+@media(max-width:600px) {
+  .hero h1 { font-size: 32px; }
+  nav a { margin: 5px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">READORA DIGITAL</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Your Digital Library</h1>
+  <p>Discover knowledge, inspiration and new opportunities through ebooks.</p>
+  <a href="#categories">Explore Our Collection</a>
+</div>
+
+<section id="categories">
+  <div class="section-title">
+    <h2>Explore Our Categories</h2>
+    <p>Find the right ebook for your next learning journey.</p>
+  </div>
+  <div class="categories">
+    <div class="category">
+      <h3>Business</h3>
+      <p>Entrepreneurship and online business.</p>
+    </div>
+    <div class="category">
+      <h3>Education</h3>
+      <p>Learning materials and study guides.</p>
+    </div>
+    <div class="category">
+      <h3>Personal Growth</h3>
+      <p>Motivation and self-development.</p>
+    </div>
+    <div class="category">
+      <h3>Lifestyle</h3>
+      <p>Practical knowledge for everyday living.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Readora Digital. All Rights Reserved.</p>
+  <p>Your Digital Library. Your Next Opportunity.</p>
+</footer>
+
+</body>
+</html>
