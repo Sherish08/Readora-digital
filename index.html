@@ -4,123 +4,136 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Readora Digital - Your online bookstore for ebooks, learning and personal growth.">
-<title>Readora Digital | Your Digital Library</title>
+<meta name="description" content="Readora Digital - Your Digital Library">
+<title>Readora Digital | Ebook Store</title>
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f8f7f3;
-  color: #18243a;
-}
-header {
-  background: #14233d;
-  color: white;
-  padding: 22px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-.logo { font-size: 25px; font-weight: bold; color: #e5bd65; }
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 18px;
-  font-size: 14px;
-}
-.hero {
-  text-align: center;
-  padding: 75px 20px;
-  background: #eae5d9;
-}
-.hero h1 { font-size: 42px; margin: 0 0 15px; }
-.hero p { color: #555; font-size: 17px; }
-.hero a {
-  display: inline-block;
-  margin-top: 18px;
-  background: #bd9141;
-  color: white;
-  padding: 14px 28px;
-  border-radius: 5px;
-  text-decoration: none;
-}
-section { padding: 45px 7%; }
-.section-title { text-align: center; margin-bottom: 30px; }
-.categories {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
-  gap: 18px;
-}
-.category {
-  background: white;
-  padding: 25px;
-  text-align: center;
-  border-radius: 9px;
-  box-shadow: 0 2px 9px #00000010;
-}
-.category h3 { color: #bd9141; }
-footer {
-  background: #14233d;
-  color: white;
-  text-align: center;
-  padding: 25px;
-  margin-top: 30px;
-}
-@media(max-width:600px) {
-  .hero h1 { font-size: 32px; }
-  nav a { margin: 5px; }
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f8f7f3;color:#18243a}
+header{background:#14233d;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:bold;color:#e5bd65}
+nav a{color:white;text-decoration:none;margin-left:15px}
+.hero{text-align:center;padding:65px 20px;background:#eae5d9}
+.hero h1{font-size:40px;margin:0 0 12px}
+.hero p{color:#555}
+.cta{display:inline-block;background:#bd9141;color:white;padding:13px 25px;text-decoration:none;border-radius:6px;margin-top:15px}
+section{padding:40px 7%}
+.heading{text-align:center}
+.search{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:25px 0}
+input,select{padding:12px;border:1px solid #ccc;border-radius:6px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.book{background:white;padding:18px;border-radius:9px;box-shadow:0 2px 9px #0001}
+.cover{height:130px;background:#14233d;color:#e5bd65;display:grid;place-items:center;font-size:30px;font-weight:bold;border-radius:6px;margin-bottom:14px}
+.book h3{font-size:16px}
+.author{color:#777;font-size:13px}
+.tag{color:#9a702b;font-size:12px}
+.book button{width:100%;padding:10px;background:#eee;border:0;border-radius:5px;margin-top:10px;color:#555}
+footer{background:#14233d;color:white;text-align:center;padding:25px}
+.notice{text-align:center;background:#fff5df;padding:15px;margin-top:25px;font-size:13px}
+@media(max-width:600px){.hero h1{font-size:30px}nav{margin-top:12px}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">READORA DIGITAL</div>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="#categories">Categories</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<div class="logo">READORA DIGITAL</div>
+<nav>
+<a href="#">Home</a>
+<a href="#books">Ebooks</a>
+<a href="#about">About</a>
+</nav>
 </header>
 
 <div class="hero">
-  <h1>Your Digital Library</h1>
-  <p>Discover knowledge, inspiration and new opportunities through ebooks.</p>
-  <a href="#categories">Explore Our Collection</a>
+<h1>Your Digital Library</h1>
+<p>Discover stories, knowledge and inspiration, one ebook at a time.</p>
+<a class="cta" href="#books">Explore Our Collection</a>
 </div>
 
-<section id="categories">
-  <div class="section-title">
-    <h2>Explore Our Categories</h2>
-    <p>Find the right ebook for your next learning journey.</p>
-  </div>
-  <div class="categories">
-    <div class="category">
-      <h3>Business</h3>
-      <p>Entrepreneurship and online business.</p>
-    </div>
-    <div class="category">
-      <h3>Education</h3>
-      <p>Learning materials and study guides.</p>
-    </div>
-    <div class="category">
-      <h3>Personal Growth</h3>
-      <p>Motivation and self-development.</p>
-    </div>
-    <div class="category">
-      <h3>Lifestyle</h3>
-      <p>Practical knowledge for everyday living.</p>
-    </div>
-  </div>
+<section id="books">
+<div class="heading">
+<h2>Our Ebook Collection</h2>
+<p>Find your next favorite read.</p>
+</div>
+
+<div class="search">
+<input id="search" type="search" placeholder="Search ebook or author...">
+<select id="filter">
+<option value="">All Categories</option>
+<option>Classic Fiction</option>
+<option>Children & Fairy Tales</option>
+<option>Adventure & Mystery</option>
+</select>
+</div>
+
+<div id="catalog" class="grid"></div>
+<div class="notice">
+Our catalog is being prepared. Availability, prices and distribution rights are still under verification.
+</div>
+</section>
+
+<section id="about">
+<div class="heading">
+<h2>About Readora Digital</h2>
+<p>Your Digital Library. Your Next Opportunity.</p>
+<p>A place to discover wonderful books and enjoy digital reading.</p>
+</div>
 </section>
 
 <footer>
-  <p>© 2026 Readora Digital. All Rights Reserved.</p>
-  <p>Your Digital Library. Your Next Opportunity.</p>
+<p>© 2026 Readora Digital. All Rights Reserved.</p>
+<p>Your Digital Library. Your Next Opportunity.</p>
 </footer>
+
+<script>
+const ebooks = [
+{title:"Pollyanna",author:"Eleanor H. Porter",category:"Children & Fairy Tales"},
+{title:"Heidi",author:"Johanna Spyri",category:"Children & Fairy Tales"},
+{title:"Dracula",author:"Bram Stoker",category:"Classic Fiction"},
+{title:"Treasure Island",author:"Robert Louis Stevenson",category:"Adventure & Mystery"},
+{title:"The Adventures of Tom Sawyer",author:"Mark Twain",category:"Adventure & Mystery"},
+{title:"The Adventures of Huckleberry Finn",author:"Mark Twain",category:"Adventure & Mystery"},
+{title:"Alice's Adventures in Wonderland",author:"Lewis Carroll",category:"Children & Fairy Tales"},
+{title:"Through the Looking Glass",author:"Lewis Carroll",category:"Children & Fairy Tales"},
+{title:"Kim",author:"Rudyard Kipling",category:"Adventure & Mystery"},
+{title:"The Swiss Twins",author:"Lucy Fitch Perkins",category:"Children & Fairy Tales"},
+{title:"The Dutch Twins",author:"Lucy Fitch Perkins",category:"Children & Fairy Tales"},
+{title:"The Wild Swans",author:"Hans Christian Andersen",category:"Children & Fairy Tales"}
+];
+
+const catalog=document.getElementById("catalog");
+
+function displayBooks(){
+const query=document.getElementById("search").value.toLowerCase();
+const category=document.getElementById("filter").value;
+
+const results=ebooks.filter(book=>
+(book.title+" "+book.author).toLowerCase().includes(query)&&
+(!category||book.category===category)
+);
+
+catalog.innerHTML="";
+
+if(results.length===0){
+catalog.innerHTML="<p>No books found.</p>";
+return;
+}
+
+results.forEach(book=>{
+catalog.innerHTML+=`
+<div class="book">
+<div class="cover">READORA</div>
+<h3>${book.title}</h3>
+<p class="author">${book.author}</p>
+<p class="tag">${book.category}</p>
+<button disabled>Coming Soon</button>
+</div>`;
+});
+}
+
+document.getElementById("search").addEventListener("input",displayBooks);
+document.getElementById("filter").addEventListener("change",displayBooks);
+displayBooks();
+</script>
 
 </body>
 </html>
