@@ -7,161 +7,163 @@
 <title>Readora Digital | Ebook Store</title>
 <style>
 :root {
-  --navy: #14233d;
-  --gold: #bd9141;
-  --paper: #f8f7f3;
-  --ink: #18243a;
+  --navy:#14233d;
+  --gold:#bd9141;
+  --paper:#f8f7f3;
+  --ink:#18243a;
 }
-* { box-sizing: border-box; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: var(--paper);
-  color: var(--ink);
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
 }
 header {
-  background: var(--navy);
-  color: #fff;
-  padding: 19px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  flex-wrap: wrap;
+  background:var(--navy);
+  color:white;
+  padding:19px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
 }
 .logo {
-  font-size: 23px;
-  font-weight: 800;
-  letter-spacing: .5px;
-  color: #e5bd65;
+  font-size:23px;
+  font-weight:800;
+  letter-spacing:.5px;
+  color:#e5bd65;
 }
 nav a {
-  color: #fff;
-  text-decoration: none;
-  margin-left: 17px;
+  color:white;
+  text-decoration:none;
+  margin-left:17px;
 }
+nav a:hover { color:#e5bd65; }
 .hero {
-  text-align: center;
-  padding: 64px 18px;
-  background: #eae5d9;
+  text-align:center;
+  padding:64px 18px;
+  background:#eae5d9;
 }
 .hero h1 {
-  font-size: clamp(30px, 5vw, 44px);
-  margin: 0 0 12px;
+  font-size:clamp(30px,5vw,44px);
+  margin:0 0 12px;
 }
 .hero p {
-  color: #555;
-  line-height: 1.6;
+  color:#555;
+  line-height:1.6;
 }
 .cta {
-  display: inline-block;
-  background: var(--gold);
-  color: white;
-  padding: 13px 24px;
-  text-decoration: none;
-  border-radius: 6px;
-  margin-top: 13px;
-  font-weight: bold;
+  display:inline-block;
+  background:var(--gold);
+  color:white;
+  padding:13px 24px;
+  text-decoration:none;
+  border-radius:6px;
+  margin-top:13px;
+  font-weight:bold;
 }
-section { padding: 38px 7%; }
-.heading { text-align: center; }
-.heading p { color: #687080; }
+section { padding:38px 7%; }
+.heading { text-align:center; }
+.heading p { color:#687080; }
 .toolbar {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin: 24px 0;
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin:24px 0;
 }
-.toolbar input, .toolbar select {
-  padding: 12px 14px;
-  border: 1px solid #d5d5d5;
-  border-radius: 7px;
-  font-size: 15px;
-  background: #fff;
-  min-width: min(100%, 230px);
+.toolbar input,.toolbar select {
+  padding:12px 14px;
+  border:1px solid #d5d5d5;
+  border-radius:7px;
+  font-size:15px;
+  background:white;
+  min-width:min(100%,230px);
 }
 .count {
-  text-align: center;
-  color: #687080;
-  font-size: 14px;
-  margin: 0 0 18px;
+  text-align:center;
+  color:#687080;
+  font-size:14px;
+  margin:0 0 18px;
 }
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
-  gap: 16px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(205px,1fr));
+  gap:16px;
 }
 .book {
-  background: #fff;
-  padding: 17px;
-  border-radius: 9px;
-  box-shadow: 0 2px 9px #0000000d;
-  display: flex;
-  flex-direction: column;
-  min-height: 220px;
+  background:white;
+  padding:17px;
+  border-radius:9px;
+  box-shadow:0 2px 9px #0000000d;
+  display:flex;
+  flex-direction:column;
+  min-height:220px;
 }
 .cover {
-  height: 88px;
-  background: linear-gradient(135deg, #14233d, #263d60);
-  color: #e5bd65;
-  display: grid;
-  place-items: center;
-  font-size: 20px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  border-radius: 6px;
-  margin-bottom: 12px;
+  height:88px;
+  background:linear-gradient(135deg,#14233d,#263d60);
+  color:#e5bd65;
+  display:grid;
+  place-items:center;
+  font-size:20px;
+  font-weight:bold;
+  letter-spacing:1px;
+  border-radius:6px;
+  margin-bottom:12px;
 }
 .book h3 {
-  font-size: 16px;
-  line-height: 1.35;
-  margin: 4px 0 7px;
+  font-size:16px;
+  line-height:1.35;
+  margin:4px 0 7px;
 }
 .author {
-  color: #737987;
-  font-size: 13px;
-  margin: 0 0 10px;
+  color:#737987;
+  font-size:13px;
+  margin:0 0 10px;
 }
 .tag {
-  color: #98702f;
-  font-size: 12px;
-  margin-top: auto;
+  color:#98702f;
+  font-size:12px;
+  margin-top:auto;
 }
 .status {
-  width: 100%;
-  padding: 10px;
-  background: #f0eee9;
-  border: 0;
-  border-radius: 5px;
-  margin-top: 12px;
-  color: #666;
-  cursor: not-allowed;
+  width:100%;
+  padding:10px;
+  background:#f0eee9;
+  border:0;
+  border-radius:5px;
+  margin-top:12px;
+  color:#666;
+  cursor:not-allowed;
 }
 .notice {
-  max-width: 850px;
-  margin: 25px auto 0;
-  background: #fff5df;
-  padding: 15px;
-  border-radius: 7px;
-  font-size: 13px;
-  line-height: 1.5;
-  color: #59451f;
+  max-width:850px;
+  margin:25px auto 0;
+  background:#fff5df;
+  padding:15px;
+  border-radius:7px;
+  font-size:13px;
+  line-height:1.5;
+  color:#59451f;
 }
 footer {
-  background: var(--navy);
-  color: #fff;
-  text-align: center;
-  padding: 25px;
-  font-size: 13px;
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:25px;
+  font-size:13px;
 }
-#about { text-align: center; line-height: 1.6; }
+#about { text-align:center; line-height:1.6; }
 @media(max-width:600px) {
-  header { justify-content: center; text-align: center; }
-  nav { width: 100%; text-align: center; }
-  nav a { margin: 0 8px; }
-  .hero { padding: 48px 16px; }
-  .grid { grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); }
+  header { justify-content:center; text-align:center; }
+  nav { width:100%; text-align:center; }
+  nav a { margin:0 8px; }
+  .hero { padding:48px 16px; }
+  .grid { grid-template-columns:repeat(auto-fit,minmax(155px,1fr)); }
 }
 </style>
 </head>
@@ -201,8 +203,7 @@ footer {
 
     <div class="notice">
       <strong>Catalog notice:</strong>
-      These titles are listed for browsing only. Prices, edition details, and distribution/resale rights are still being verified.
-      Purchase and download are not yet available.
+      These titles are listed for browsing only. Prices, edition details, and distribution/resale rights are still being verified. Purchase and download are not yet available.
     </div>
   </section>
 
@@ -220,74 +221,195 @@ footer {
 
 <script>
 const ebooks = [
-{"id":"RD060","title":"The Japanese Twins","author":"Lucy Fitch Perkins","category":"Children & Fairy Tales"},
-{"id":"RD061","title":"The Phoenix Bird","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD062","title":"The Fir Tree","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD063","title":"The Icebrg Express","author":"Not identified from filename","category":"Classic Fiction"},
-{"id":"RD064","title":"A Voyage in a Baloon","author":"Jules Verne","category":"Classic Fiction"},
-{"id":"RD065","title":"The Bobbsey Twins at School","author":"Not identified from filename","category":"Children & Fairy Tales"},
-{"id":"RD066","title":"The Old House","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD067","title":"Little Tuk","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD068","title":"Richard Dare's Venture","author":"Edward Stratemeyer","category":"Classic Fiction"},
-{"id":"RD069","title":"Strange Case of Dr. Jekyll and Mr. Hyde","author":"Robert Louis Stevenson","category":"Classic Fiction"},
-{"id":"RD070","title":"A Warrior's Daughter","author":"Zitkala-Sa","category":"Classic Fiction"},
-{"id":"RD071","title":"Patty in Paris","author":"Carolyn Wells","category":"Classic Fiction"},
-{"id":"RD072","title":"Paula the Waldensian","author":"Eva Lecomte","category":"Classic Fiction"},
-{"id":"RD073","title":"The Shirt-Collar","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD074","title":"Young Folks' History of England","author":"Charlotte M. Yonge","category":"Education & Learning"},
-{"id":"RD075","title":"The Pony Rider Boys in New Mexico","author":"Frank Gee Patchin","category":"Adventure & Mystery"},
-{"id":"RD076","title":"The Outdoor Girls at Rainbow Lake","author":"Laura Lee Hope","category":"Classic Fiction"},
-{"id":"RD077","title":"What the Moon Saw","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD078","title":"Raspberry Jam","author":"Carolyn Wells","category":"Classic Fiction"},
-{"id":"RD079","title":"Pollyanna","author":"Eleanor H. Porter","category":"Children & Fairy Tales"},
-{"id":"RD080","title":"Dorothy Dale","author":"Margaret Penrose","category":"Classic Fiction"},
-{"id":"RD081","title":"Vicky Van","author":"Carolyn Wells","category":"Classic Fiction"},
-{"id":"RD082","title":"The Outdoor Girls at Wild Rose Lodge","author":"Laura Lee Hope","category":"Classic Fiction"},
-{"id":"RD083","title":"The Drop of Water","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD084","title":"Story Hour Readers Book 3","author":"Not identified from filename","category":"Classic Fiction"},
-{"id":"RD085","title":"The Emperor's New Suit","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD086","title":"The Motor Boys on the Pacific","author":"Clarence Young","category":"Classic Fiction"},
-{"id":"RD087","title":"Dracula","author":"Bram Stoker","category":"Classic Fiction"},
-{"id":"RD088","title":"On the Trail of Pontiac","author":"Edward Stratemeyer","category":"Classic Fiction"},
-{"id":"RD089","title":"Marjorie's Vacation","author":"Carolyn Wells","category":"Classic Fiction"},
-{"id":"RD090","title":"Ruth Fielding of the Red Mill","author":"Not identified from filename","category":"Classic Fiction"},
-{"id":"RD091","title":"The Snow Queen in Seven Stories","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD092","title":"The Goloshes of Fortune","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD093","title":"The Little Elder Tree-Mother","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD094","title":"Tom Slade","author":"Not identified from filename","category":"Classic Fiction"},
-{"id":"RD095","title":"Treasure Island","author":"Robert Louis Stevenson","category":"Adventure & Mystery"},
-{"id":"RD096","title":"Around the Week","author":"Rudy Hart","category":"Classic Fiction"},
-{"id":"RD097","title":"The Daisy","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD098","title":"Just David","author":"Eleanor H. Porter","category":"Classic Fiction"},
-{"id":"RD099","title":"The Scotch Twins","author":"Lucy Fitch Perkins","category":"Children & Fairy Tales"},
-{"id":"RD100","title":"The Grey Fairy Book","author":"Andrew Lang","category":"Children & Fairy Tales"},
-{"id":"RD101","title":"The Nightingale","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD102","title":"The Old Street Lamp","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD103","title":"Youth Challenges","author":"Clarence B. Kelland","category":"Classic Fiction"},
-{"id":"RD104","title":"The Storks","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD105","title":"Bluebeard","author":"Not identified from filename","category":"Classic Fiction"},
-{"id":"RD106","title":"Warlord of Mars","author":"Edgar Rice Burroughs","category":"Adventure & Mystery"},
-{"id":"RD107","title":"Adventures of Sonny Bear","author":"Frances Margaret Fox","category":"Adventure & Mystery"},
-{"id":"RD108","title":"Maid of Mars","author":"Not identified from filename","category":"Adventure & Mystery"},
-{"id":"RD109","title":"The Elf of the Rose","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD110","title":"The King of Ireland's Son","author":"Padraic Colum","category":"Classic Fiction"},
-{"id":"RD111","title":"Grace Harlowe's Senior Year at High School","author":"Jessie Graham Flower","category":"Education & Learning"},
-{"id":"RD112","title":"Bonnie Prince Charlie","author":"G. A. Henty","category":"Adventure & Mystery"},
-{"id":"RD113","title":"Beric the Briton","author":"G. A. Henty","category":"Adventure & Mystery"},
-{"id":"RD114","title":"The Brave Tin Soldier","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD115","title":"Patty's Suitors","author":"Carolyn Wells","category":"Classic Fiction"},
-{"id":"RD116","title":"The Saucy Boy","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD117","title":"The Metal Pig","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD118","title":"Neal, the Miller","author":"James Otis","category":"Classic Fiction"},
-{"id":"RD119","title":"The Flying Trunk","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-{"id":"RD120","title":"The Little Match Seller","author":"Hans Christian Andersen","category":"Children & Fairy Tales"},
-];const catalog = document.getElementById("catalog");
+["RD001","The Pedler of Dust Sticks","Eliza Lee Follen","Classic Fiction"],
+["RD002","Piccolissima","Eliza Lee Follen","Classic Fiction"],
+["RD003","Two Festivals","Eliza Lee Follen","Classic Fiction"],
+["RD004","Who Spoke Next","Eliza Lee Follen","Classic Fiction"],
+["RD005","The Dutch Twins","Lucy Fitch Perkins","Children & Fairy Tales"],
+["RD006","The Swiss Twins","Lucy Fitch Perkins","Children & Fairy Tales"],
+["RD007","The Story of a Bold Tin Soldier","Laura Lee Hope","Children & Fairy Tales"],
+["RD008","The Story of Calico Clown","Laura Lee Hope","Children & Fairy Tales"],
+["RD009","The Case of Summerfield","William Henry Rhodes","Classic Fiction"],
+["RD010","What the Animals Do and Say","Eliza Lee Follen","Classic Fiction"],
+["RD011","True Stories about Cats and Dogs","Eliza Lee Follen","Classic Fiction"],
+["RD012","The Talkative Wig","Eliza Lee Follen","Classic Fiction"],
+["RD013","Travellers' Tales","Eliza Lee Follen","Classic Fiction"],
+["RD014","Tom Sawyer, Detective","Mark Twain","Adventure & Mystery"],
+["RD015","Master Sunshine","Mrs. C. F. Fraser","Classic Fiction"],
+["RD016","The Shepherdess and the Sweep","Hans Christian Andersen","Children & Fairy Tales"],
+["RD017","The Motor Girls On Cedar Lake","Margaret Penrose","Adventure & Mystery"],
+["RD018","Grandmother","Hans Christian Andersen","Children & Fairy Tales"],
+["RD019","The Bobbsey Twins in the Country","Laura Lee Hope","Children & Fairy Tales"],
+["RD020","The Hunting of the Snark","Not identified from filename","Children & Fairy Tales"],
+["RD021","Holger Danske","Hans Christian Andersen","Children & Fairy Tales"],
+["RD022","The Jumper","Hans Christian Andersen","Children & Fairy Tales"],
+["RD023","The Bell","Hans Christian Andersen","Children & Fairy Tales"],
+["RD024","In the Uttermost Parts of the Sea","Hans Christian Andersen","Children & Fairy Tales"],
+["RD025","Fifty Fabulous Fables","Lida Brown McMurry","Children & Fairy Tales"],
+["RD026","The Young Firemen of Lakeville","Frank V. Webster","Classic Fiction"],
+["RD027","Conscience","Eliza Lee Follen","Education & Learning"],
+["RD028","By the Almshouse Window","Hans Christian Andersen","Children & Fairy Tales"],
+["RD029","The Happy Family","Hans Christian Andersen","Children & Fairy Tales"],
+["RD030","The Elfin Hill","Hans Christian Andersen","Children & Fairy Tales"],
+["RD031","Everything in the Right Place","Hans Christian Andersen","Children & Fairy Tales"],
+["RD032","The Shadow","Hans Christian Andersen","Children & Fairy Tales"],
+["RD033","The Story of a Mother","Hans Christian Andersen","Children & Fairy Tales"],
+["RD034","The Last Pearl","Hans Christian Andersen","Children & Fairy Tales"],
+["RD035","The French Twins","Lucy Fitch Perkins","Children & Fairy Tales"],
+["RD036","The Darning Needle","Hans Christian Andersen","Children & Fairy Tales"],
+["RD037","The Goblin and the Huckster","Hans Christian Andersen","Children & Fairy Tales"],
+["RD038","On a Torn-Away World","Roy Rockwood","Classic Fiction"],
+["RD039","The Boys of Bellwood School","Frank V. Webster","Education & Learning"],
+["RD040","The Sun Beam and the Captive","Hans Christian Andersen","Children & Fairy Tales"],
+["RD041","The Neighboring Families","Hans Christian Andersen","Children & Fairy Tales"],
+["RD042","A Cheerful Temper","Hans Christian Andersen","Children & Fairy Tales"],
+["RD043","The Top and Ball","Hans Christian Andersen","Children & Fairy Tales"],
+["RD044","The Flax","Hans Christian Andersen","Children & Fairy Tales"],
+["RD045","A Great Grief","Hans Christian Andersen","Children & Fairy Tales"],
+["RD046","There is No Doubt About It","Hans Christian Andersen","Children & Fairy Tales"],
+["RD047","The Ugly Duckling","Hans Christian Andersen","Children & Fairy Tales"],
+["RD048","Phantasmagoria and Other Poems","Not identified from filename","Poetry & Literature"],
+["RD049","The Dumb Book","Hans Christian Andersen","Children & Fairy Tales"],
+["RD050","The Pea Blossom","Hans Christian Andersen","Children & Fairy Tales"],
+["RD051","Through Space to Mars","Roy Rockwood","Adventure & Mystery"],
+["RD052","Two Maidens","Hans Christian Andersen","Children & Fairy Tales"],
+["RD053","The Puppet Show Man","Hans Christian Andersen","Children & Fairy Tales"],
+["RD054","She Was Good for Nothing","Hans Christian Andersen","Children & Fairy Tales"],
+["RD055","Peck's Bad Boy With the Cowboys","Hon. Geo. W. Peck","Classic Fiction"],
+["RD056","A Story","Hans Christian Andersen","Children & Fairy Tales"],
+["RD057","The Red Shoes","Hans Christian Andersen","Children & Fairy Tales"],
+["RD058","The Pony Rider Boys in the Ozarks","Frank Gee Patchin","Adventure & Mystery"],
+["RD059","Under the Willow-Tree","Hans Christian Andersen","Children & Fairy Tales"],
+["RD060","The Japanese Twins","Lucy Fitch Perkins","Children & Fairy Tales"],
+["RD061","The Phoenix Bird","Hans Christian Andersen","Children & Fairy Tales"],
+["RD062","The Fir Tree","Hans Christian Andersen","Children & Fairy Tales"],
+["RD063","The Icebrg Express","Not identified from filename","Classic Fiction"],
+["RD064","A Voyage in a Baloon","Jules Verne","Classic Fiction"],
+["RD065","The Bobbsey Twins at School","Not identified from filename","Children & Fairy Tales"],
+["RD066","The Old House","Hans Christian Andersen","Children & Fairy Tales"],
+["RD067","Little Tuk","Hans Christian Andersen","Children & Fairy Tales"],
+["RD068","Richard Dare's Venture","Edward Stratemeyer","Classic Fiction"],
+["RD069","Strange Case of Dr. Jekyll and Mr. Hyde","Robert Louis Stevenson","Classic Fiction"],
+["RD070","A Warrior's Daughter","Zitkala-Sa","Classic Fiction"],
+["RD071","Patty in Paris","Carolyn Wells","Classic Fiction"],
+["RD072","Paula the Waldensian","Eva Lecomte","Classic Fiction"],
+["RD073","The Shirt-Collar","Hans Christian Andersen","Children & Fairy Tales"],
+["RD074","Young Folks' History of England","Charlotte M. Yonge","Education & Learning"],
+["RD075","The Pony Rider Boys in New Mexico","Frank Gee Patchin","Adventure & Mystery"],
+["RD076","The Outdoor Girls at Rainbow Lake","Laura Lee Hope","Classic Fiction"],
+["RD077","What the Moon Saw","Hans Christian Andersen","Children & Fairy Tales"],
+["RD078","Raspberry Jam","Carolyn Wells","Classic Fiction"],
+["RD079","Pollyanna","Eleanor H. Porter","Children & Fairy Tales"],
+["RD080","Dorothy Dale","Margaret Penrose","Classic Fiction"],
+["RD081","Vicky Van","Carolyn Wells","Classic Fiction"],
+["RD082","The Outdoor Girls at Wild Rose Lodge","Laura Lee Hope","Classic Fiction"],
+["RD083","The Drop of Water","Hans Christian Andersen","Children & Fairy Tales"],
+["RD084","Story Hour Readers Book 3","Not identified from filename","Classic Fiction"],
+["RD085","The Emperor's New Suit","Hans Christian Andersen","Children & Fairy Tales"],
+["RD086","The Motor Boys on the Pacific","Clarence Young","Classic Fiction"],
+["RD087","Dracula","Bram Stoker","Classic Fiction"],
+["RD088","On the Trail of Pontiac","Edward Stratemeyer","Classic Fiction"],
+["RD089","Marjorie's Vacation","Carolyn Wells","Classic Fiction"],
+["RD090","Ruth Fielding of the Red Mill","Not identified from filename","Classic Fiction"],
+["RD091","The Snow Queen in Seven Stories","Hans Christian Andersen","Children & Fairy Tales"],
+["RD092","The Goloshes of Fortune","Hans Christian Andersen","Children & Fairy Tales"],
+["RD093","The Little Elder Tree-Mother","Hans Christian Andersen","Children & Fairy Tales"],
+["RD094","Tom Slade","Not identified from filename","Classic Fiction"],
+["RD095","Treasure Island","Robert Louis Stevenson","Adventure & Mystery"],
+["RD096","Around the Week","Rudy Hart","Classic Fiction"],
+["RD097","The Daisy","Hans Christian Andersen","Children & Fairy Tales"],
+["RD098","Just David","Eleanor H. Porter","Classic Fiction"],
+["RD099","The Scotch Twins","Lucy Fitch Perkins","Children & Fairy Tales"],
+["RD100","The Grey Fairy Book","Andrew Lang","Children & Fairy Tales"],
+["RD101","The Nightingale","Hans Christian Andersen","Children & Fairy Tales"],
+["RD102","The Old Street Lamp","Hans Christian Andersen","Children & Fairy Tales"],
+["RD103","Youth Challenges","Clarence B. Kelland","Classic Fiction"],
+["RD104","The Storks","Hans Christian Andersen","Children & Fairy Tales"],
+["RD105","Bluebeard","Not identified from filename","Classic Fiction"],
+["RD106","Warlord of Mars","Edgar Rice Burroughs","Adventure & Mystery"],
+["RD107","Adventures of Sonny Bear","Frances Margaret Fox","Adventure & Mystery"],
+["RD108","Maid of Mars","Not identified from filename","Adventure & Mystery"],
+["RD109","The Elf of the Rose","Hans Christian Andersen","Children & Fairy Tales"],
+["RD110","The King of Ireland's Son","Padraic Colum","Classic Fiction"],
+["RD111","Grace Harlowe's Senior Year at High School","Jessie Graham Flower","Education & Learning"],
+["RD112","Bonnie Prince Charlie","G. A. Henty","Adventure & Mystery"],
+["RD113","Beric the Briton","G. A. Henty","Adventure & Mystery"],
+["RD114","The Brave Tin Soldier","Hans Christian Andersen","Children & Fairy Tales"],
+["RD115","Patty's Suitors","Carolyn Wells","Classic Fiction"],
+["RD116","The Saucy Boy","Hans Christian Andersen","Children & Fairy Tales"],
+["RD117","The Metal Pig","Hans Christian Andersen","Children & Fairy Tales"],
+["RD118","Neal, the Miller","James Otis","Classic Fiction"],
+["RD119","The Flying Trunk","Hans Christian Andersen","Children & Fairy Tales"],
+["RD120","The Little Match Seller","Hans Christian Andersen","Children & Fairy Tales"],
+["RD121","Good Stories For Great Holidays","Frances Jenkins Olcott","Classic Fiction"],
+["RD122","The Garden of Paradise","Hans Christian Andersen","Children & Fairy Tales"],
+["RD123","The Pony Rider Boys in the Rockies","Frank Gee Patchin","Adventure & Mystery"],
+["RD124","The Shepherd's Story of the Bond of Friendship","Hans Christian Andersen","Children & Fairy Tales"],
+["RD125","A Rose from Homer's Grave","Hans Christian Andersen","Children & Fairy Tales"],
+["RD126","The Princess and the Pea","Hans Christian Andersen","Children & Fairy Tales"],
+["RD127","The Money-Box","Hans Christian Andersen","Children & Fairy Tales"],
+["RD128","A March on London","G. A. Henty","Adventure & Mystery"],
+["RD129","The Angel","Hans Christian Andersen","Children & Fairy Tales"],
+["RD130","Jan of the Windmill","Not identified from filename","Classic Fiction"],
+["RD131","Around the World in a Berry Wagon","Not identified from filename","Classic Fiction"],
+["RD132","Little Claus and Big Claus","Hans Christian Andersen","Children & Fairy Tales"],
+["RD133","The Little Mermaid","Hans Christian Andersen","Children & Fairy Tales"],
+["RD134","Little Tiny or Thumbelina","Hans Christian Andersen","Children & Fairy Tales"],
+["RD135","The Buckwheat","Hans Christian Andersen","Children & Fairy Tales"],
+["RD136","Little Ida's Flowers","Hans Christian Andersen","Children & Fairy Tales"],
+["RD137","The Swineherd","Hans Christian Andersen","Children & Fairy Tales"],
+["RD138","Abducted to Oz","Bob Evans and Chris Dulabone","Classic Fiction"],
+["RD139","The Wicked Prince","Hans Christian Andersen","Children & Fairy Tales"],
+["RD140","The Belgian Twins","Lucy Fitch Perkins","Children & Fairy Tales"],
+["RD141","The Travelling Companion","Hans Christian Andersen","Children & Fairy Tales"],
+["RD142","The Tinder-Box","Hans Christian Andersen","Children & Fairy Tales"],
+["RD143","Heidi","Johanna Spyri","Children & Fairy Tales"],
+["RD144","The Motor Girls on a Tour","Margaret Penrose","Adventure & Mystery"],
+["RD145","Miss Billy's Decision","Eleanor H. Porter","Classic Fiction"],
+["RD146","By Pike and Dyke: A Tale of the Rise of the Dutch Republic","G. A. Henty","Adventure & Mystery"],
+["RD147","Saint George for England","G. A. Henty","Adventure & Mystery"],
+["RD148","Ole-Luk-Oie, the Dream-God","Hans Christian Andersen","Children & Fairy Tales"],
+["RD149","The Talkative Wig","Eliza Lee Follen","Classic Fiction"],
+["RD150","The Children's Book of Christmas Stories","Not identified from filename","Children & Fairy Tales"],
+["RD151","American Notes","Rudyard Kipling","Adventure & Mystery"],
+["RD152","Winding Paths","Gertrude Page","Classic Fiction"],
+["RD153","Twenty Thousand Leagues Under the Sea","Jules Verne","Classic Fiction"],
+["RD154","Hans Binker","Not identified from filename","Classic Fiction"],
+["RD155","Nan Sherwood at Pine Camp","Not identified from filename","Classic Fiction"],
+["RD156","Grandfather Frog Stays in the Smiling Pool","Not identified from filename","Children & Fairy Tales"],
+["RD157","Patty's Butterfly Days","Carolyn Wells","Classic Fiction"],
+["RD158","Captains Courageous","Rudyard Kipling","Adventure & Mystery"],
+["RD159","Miss Billy Married","Eleanor H. Porter","Classic Fiction"],
+["RD160","Grace Harlowe's Second Year at Overton College","Jessie Graham Flower","Classic Fiction"],
+["RD161","Soldiers Three","Rudyard Kipling","Adventure & Mystery"],
+["RD162","The Dawn of a Tomorrow","Frances Hodgson Burnett","Children & Fairy Tales"],
+["RD163","The Neatness of Bobby Coon","Thornton W. Burgess","Children & Fairy Tales"],
+["RD164","The Adventures of the Stockbroker's Clerk","Arthur Conan Doyle","Children & Fairy Tales"],
+["RD165","Kim","Rudyard Kipling","Adventure & Mystery"],
+["RD166","Stalky & Co.","Rudyard Kipling","Adventure & Mystery"],
+["RD167","The Return of Tarzan","Edgar Rice Burroughs","Children & Fairy Tales"],
+["RD168","Life's Handicap","Rudyard Kipling","Adventure & Mystery"],
+["RD169","The Beautiful Book of Nursery Rhymes","Frank Adams","Children & Fairy Tales"],
+["RD170","The Tale of Ferdinand Frog","Arthur Scott Bailey","Children & Fairy Tales"],
+["RD171","The Golden Fleece and the Heroes Who Lived Before Achilles","Not identified from filename","Classic Fiction"],
+["RD172","Actions and Reactions","Not identified from filename","Classic Fiction"],
+["RD173","The Gods of Mars","Edgar Rice Burroughs","Children & Fairy Tales"],
+["RD174","Fleet in Being","Rudyard Kipling","Adventure & Mystery"],
+["RD175","The Chessmen of Mars","Edgar Rice Burroughs","Children & Fairy Tales"],
+["RD176","Esther and Harbonah","Not identified from filename","Classic Fiction"],
+["RD177","The Adventures of Huckleberry Finn","Mark Twain","Children & Fairy Tales"],
+["RD178","The Story of a White Rocking Horse","Laura Lee Hope","Children & Fairy Tales"],
+["RD179","The Wild Swans","Hans Christian Andersen","Children & Fairy Tales"],
+["RD180","Through the Looking Glass","Not identified from filename","Classic Fiction"],
+["RD181","Puck of Pook's Hill","Rudyard Kipling","Adventure & Mystery"]
+];
+
+const catalog = document.getElementById("catalog");
 const searchInput = document.getElementById("search");
 const categoryFilter = document.getElementById("filter");
 const countDisplay = document.getElementById("count");
 
-// Build category options automatically
-const categories = [...new Set(ebooks.map(book => book.category))].sort();
+const categories = [...new Set(ebooks.map(book => book[3]))].sort();
 
 categories.forEach(category => {
   const option = document.createElement("option");
@@ -296,24 +418,22 @@ categories.forEach(category => {
   categoryFilter.appendChild(option);
 });
 
-// Display books
 function displayBooks() {
   const searchTerm = searchInput.value.trim().toLowerCase();
   const selectedCategory = categoryFilter.value;
 
   const filteredBooks = ebooks.filter(book => {
     const matchesSearch =
-      book.title.toLowerCase().includes(searchTerm) ||
-      book.author.toLowerCase().includes(searchTerm);
+      book[1].toLowerCase().includes(searchTerm) ||
+      book[2].toLowerCase().includes(searchTerm);
 
     const matchesCategory =
-      !selectedCategory || book.category === selectedCategory;
+      !selectedCategory || book[3] === selectedCategory;
 
     return matchesSearch && matchesCategory;
   });
 
   catalog.innerHTML = "";
-
   countDisplay.textContent =
     `Showing ${filteredBooks.length} of ${ebooks.length} ebooks`;
 
@@ -332,15 +452,15 @@ function displayBooks() {
     cover.textContent = "READORA";
 
     const title = document.createElement("h3");
-    title.textContent = book.title;
+    title.textContent = book[1];
 
     const author = document.createElement("p");
     author.className = "author";
-    author.textContent = "By " + book.author;
+    author.textContent = "By " + book[2];
 
     const category = document.createElement("p");
     category.className = "tag";
-    category.textContent = book.category;
+    category.textContent = book[3];
 
     const button = document.createElement("button");
     button.className = "status";
@@ -355,7 +475,6 @@ function displayBooks() {
 
 searchInput.addEventListener("input", displayBooks);
 categoryFilter.addEventListener("change", displayBooks);
-
 displayBooks();
 </script>
 
