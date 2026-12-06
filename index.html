@@ -123,6 +123,17 @@ section {padding:38px 7%}
   border-radius:6px;
   margin-bottom:12px;
 }
+.cover-image {
+  display:block;
+  width:100%;
+  aspect-ratio:2 / 3;
+  max-height:270px;
+  object-fit:contain;
+  background:#f2f0eb;
+  border-radius:6px;
+  margin-bottom:12px;
+}
+
 .book h3 {
   font-size:16px;
   line-height:1.35;
@@ -444,9 +455,27 @@ function displayBooks() {
     const card = document.createElement("article");
     card.className = "book";
 
-    const cover = document.createElement("div");
-    cover.className = "cover";
-    cover.textContent = "READORA";
+    const cover = document.createElement("img");
+    cover.className = "cover-image";
+    cover.alt = "Cover of " + book.title;
+    cover.loading = "lazy";
+    cover.referrerPolicy = "no-referrer";
+
+    if (book.fileId) {
+      cover.src = "https://drive.google.com/thumbnail?id=" +
+        encodeURIComponent(book.fileId) + "&sz=w500";
+      cover.addEventListener("error",() => {
+        const fallback = document.createElement("div");
+        fallback.className = "cover";
+        fallback.textContent = "READORA";
+        cover.replaceWith(fallback);
+      },{once:true});
+    } else {
+      cover.replaceWith(Object.assign(document.createElement("div"),{
+        className:"cover",
+        textContent:"READORA"
+      }));
+    }
 
     const title = document.createElement("h3");
     title.textContent = book.title;
@@ -488,7 +517,9 @@ async function loadBooks() {
     ebooks = data.books.map((book,index) => ({
       id: "RD" + String(index + 1).padStart(3,"0"),
       title: String(book.title || "").trim(),
-      category: String(book.collection || "General").trim()
+      category: String(book.collection || "General").trim(),
+      fileId: String(book.fileId || book.file_id || book.id || "").trim() ||
+        ((String(book.downloadLink || book.download_link || "").match(/[?&]id=([^&]+)/) || [])[1] || "")
     })).filter(book => book.title);
 
     const categories = [...new Set(ebooks.map(book => book.category))].sort();
